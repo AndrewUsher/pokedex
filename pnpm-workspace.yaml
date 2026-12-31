@@ -10,3 +10,6 @@ allowBuilds:
   sharp: true
 minimumReleaseAgeExclude:
   - gatsby@5.16.4
+publicHoistPattern:
+  - '*gatsby*'
+  - '*'
