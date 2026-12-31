@@ -20,7 +20,7 @@ const typeColors = {
 
 const renderType = (type) => (
   <Link to={`/${type.toLowerCase()}`} key={type}>
-    <span className={`mr-4 inline-block bg-orange-500 px-3 py-2 font-sans text-xl text-white ${typeColors[type.toLowerCase()] ?? ''}`}>
+    <span className={`mr-4 inline-block px-3 py-2 font-sans text-xl text-white ${typeColors[type.toLowerCase()] ?? 'bg-orange-500'}`}>
       {type}
     </span>
   </Link>
