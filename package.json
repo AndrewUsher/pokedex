@@ -7,6 +7,7 @@
   "license": "MIT",
   "dependencies": {
     "gatsby": "5.16.4",
+    "gatsby-plugin-postcss": "6.16.1",
     "gatsby-plugin-typography": "5.16.1",
     "gatsby-source-graphql": "5.16.1",
     "global-agent": "4.1.11",
@@ -23,10 +24,13 @@
   },
   "devDependencies": {
     "@drewster/eslint-config": "6.0.0",
+    "@tailwindcss/postcss": "4.3.5",
     "@types/node": "26.6.12",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "eslint": "10.17.0",
+    "postcss": "8.5.35",
+    "tailwindcss": "4.3.5",
     "typescript": "7.1.2"
   }
 }

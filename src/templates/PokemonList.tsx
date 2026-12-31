@@ -8,16 +8,16 @@ const PokemonList = ({
   console.log(pageContext)
   return (
     <Layout>
-      <section className="container">
+      <section className="mx-auto grid max-w-[1200px] grid-cols-[repeat(auto-fill,minmax(300px,1fr))] gap-5 px-4">
         {pageContext?.pokemon?.pokemons?.map((pokemon) => (
           <Link
             key={pokemon?.name ?? ''}
             to={`/${pokemon?.name?.toLowerCase()}`}
-            className="pokemon card"
+            className="rounded-sm bg-white pb-[30px] shadow-sm transition-shadow hover:shadow-xl"
           >
-            <h2 className="list-heading">{pokemon?.name}</h2>
-            <div className="image-container">
-              <img src={pokemon?.image ?? ''} alt={pokemon?.name ?? ''} />
+            <h2 className="text-center">{pokemon?.name}</h2>
+            <div className="text-center">
+              <img className="mx-auto h-[200px] max-w-full" src={pokemon?.image ?? ''} alt={pokemon?.name ?? ''} />
             </div>
           </Link>
         ))}

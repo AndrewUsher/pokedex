@@ -17,6 +17,7 @@ export default {
       options: {
         pathToConfigModule: 'src/utils/typography'
       }
-    }
+    },
+    'gatsby-plugin-postcss'
   ]
 } satisfies GatsbyConfig
