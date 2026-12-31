@@ -8,14 +8,10 @@
   "dependencies": {
     "gatsby": "5.16.4",
     "gatsby-plugin-postcss": "6.16.1",
-    "gatsby-plugin-typography": "5.16.1",
     "gatsby-source-graphql": "5.16.1",
     "global-agent": "4.1.11",
     "react": "19.3.1",
-    "react-dom": "19.3.1",
-    "react-typography": "0.16.23",
-    "typography": "0.16.24",
-    "typography-theme-grand-view": "0.16.19"
+    "react-dom": "19.3.1"
   },
   "scripts": {
     "dev": "gatsby develop --port 3000",

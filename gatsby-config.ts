@@ -12,12 +12,6 @@ export default {
         url: 'https://graphql-pokemon2.vercel.app/'
       }
     },
-    {
-      resolve: 'gatsby-plugin-typography',
-      options: {
-        pathToConfigModule: 'src/utils/typography'
-      }
-    },
     'gatsby-plugin-postcss'
   ]
 } satisfies GatsbyConfig

@@ -28,7 +28,7 @@ const renderType = (type) => (
 
 const renderTypes = ({ heading, types }) => types && (
   <>
-    {heading && <h2>{heading}</h2>}
+    {heading && <h2 className="mb-3 mt-5 text-2xl font-bold">{heading}</h2>}
     {types.map(renderType)}
   </>
 )
@@ -38,24 +38,24 @@ const SinglePokemon = ({ pageContext: { data: pokemon } }) => {
   return (
     <Layout>
       <article className="mx-auto h-full max-w-[1200px] rounded-sm bg-white p-[30px] shadow-[0_1px_3px_rgba(0,0,0,0.12),0_1px_2px_rgba(0,0,0,0.24)]">
-        <h1 className="mt-0">{name}</h1>
+        <h1 className="mb-4 mt-0 text-3xl font-bold">{name}</h1>
         {renderTypes({ types })}
         <div className="text-center">
           <img className="mx-auto max-w-full" src={image} alt={name}/>
         </div>
-        <h3 className="mt-0">Max CP: {maxCP}</h3>
-        <h3 className="mt-0">Max HP: {maxHP}</h3>
+        <h3 className="mb-2 mt-0 text-lg font-bold">Max CP: {maxCP}</h3>
+        <h3 className="mb-2 mt-0 text-lg font-bold">Max HP: {maxHP}</h3>
         {renderTypes({ heading: 'Resistances', types: resistant })}
         {renderTypes({ heading: 'Weaknessess', types: weaknesses })}
         {evolutions && (
           <>
-            <h2>Evolutions</h2>
+            <h2 className="mb-3 mt-5 text-2xl font-bold">Evolutions</h2>
             <div className="flex flex-wrap gap-[30px]">
               {evolutions.map(evolution => (
                 <Fragment key={evolution.name}>
                   <div>
                     <Link to={`/${evolution.name.toLowerCase()}`} key={evolution.name}>
-                      <h3>{evolution.name}</h3>
+                      <h3 className="mb-2 mt-0 text-xl font-bold">{evolution.name}</h3>
                     </Link>
                     <div>
                       {evolution.types.map(renderType)}

@@ -15,7 +15,7 @@ const PokemonList = ({
             to={`/${pokemon?.name?.toLowerCase()}`}
             className="rounded-sm bg-white pb-[30px] shadow-sm transition-shadow hover:shadow-xl"
           >
-            <h2 className="text-center">{pokemon?.name}</h2>
+            <h2 className="mb-4 mt-0 text-center text-2xl font-bold">{pokemon?.name}</h2>
             <div className="text-center">
               <img className="mx-auto h-[200px] max-w-full" src={pokemon?.image ?? ''} alt={pokemon?.name ?? ''} />
             </div>
