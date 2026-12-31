@@ -17,7 +17,6 @@ export default {
       options: {
         pathToConfigModule: 'src/utils/typography'
       }
-    },
-    'gatsby-plugin-sass'
+    }
   ]
 } satisfies GatsbyConfig

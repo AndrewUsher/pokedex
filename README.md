@@ -20,13 +20,13 @@ git clone https://github.com/AndrewUsher/pokedex.git
 2. Install dependendencies
 
 ```bash
-yarn
+pnpm install
 ```
 
 3. Start dev server
 
 ```
-yarn dev
+pnpm dev
 ```
 
 4. Access the site at http://localhost:3000 :tada:
@@ -35,6 +35,6 @@ yarn dev
 
 - [Gatsby](https://www.gatsbyjs.com/)
 - [Pokemon GraphQL Endpoint](https://github.com/lucasbento/graphql-pokemon)
-- [SASS](https://sass-lang.com/)
+- [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
 - [Typography](https://kyleamathews.github.io/typography.js/)
 - [Vercel](https://vercel.com/)
