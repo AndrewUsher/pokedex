@@ -186,14 +186,14 @@ importers:
   .:
     dependencies:
       gatsby:
-        specifier: 5.16.4
-        version: 5.16.4(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2)
+        specifier: 5.16.5
+        version: 5.16.5(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2)
       gatsby-plugin-postcss:
         specifier: 6.16.1
-        version: 6.16.1(gatsby@5.16.4(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2))(postcss@8.5.35)(typescript@7.1.2)(webpack@5.98.0(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(postcss@8.5.35))
+        version: 6.16.1(gatsby@5.16.5(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2))(postcss@8.5.35)(typescript@7.1.2)(webpack@5.98.0(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(postcss@8.5.35))
       gatsby-source-graphql:
         specifier: 5.16.1
-        version: 5.16.1(@types/react@19.3.4)(gatsby@5.16.4(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.16.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 5.16.1(@types/react@19.3.4)(gatsby@5.16.5(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.16.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       global-agent:
         specifier: 4.1.11
         version: 4.1.11
@@ -3776,8 +3776,8 @@ packages:
     resolution: {integrity: sha512-uf8zTpXsyXpQe1FdSZwivZKY81J9Uo0WkrscYWv3VEjoT3eDQOZQ8gFnXEoJECTWHXZHx5X6jrC0ZxLY8D15yQ==}
     engines: {node: '>=18.0.0 <26'}
 
-  gatsby@5.16.4:
-    resolution: {integrity: sha512-ylxwLjAu0KsPcVSbhyW3V0g8qDyy2ACFcApFYAiLPSnMdt1f70fppbJl4IXqaNs/gX/UwTiEZ+JNS7xv7VA37w==}
+  gatsby@5.16.5:
+    resolution: {integrity: sha512-IRKrZJp5uPNjfBunrhnbh4EVNoYtXKbOtjc3hUKtIRUejxNyKIgL8x/H6zqsjONY36THcwD1nzriFtxzfx7xNQ==}
     engines: {node: '>=18.0.0 <26'}
     hasBin: true
     peerDependencies:
@@ -9070,12 +9070,12 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  babel-plugin-remove-graphql-queries@5.16.1(@babel/core@7.29.21(supports-color@8.1.1))(gatsby@5.16.4(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2)):
+  babel-plugin-remove-graphql-queries@5.16.1(@babel/core@7.29.21(supports-color@8.1.1))(gatsby@5.16.5(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2)):
     dependencies:
       '@babel/core': 7.29.21(supports-color@8.1.1)
       '@babel/runtime': 7.29.20
       '@babel/types': 7.29.20
-      gatsby: 5.16.4(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2)
+      gatsby: 5.16.5(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2)
       gatsby-core-utils: 4.16.1
 
   babel-plugin-syntax-trailing-function-commas@7.0.0-beta.0: {}
@@ -10948,7 +10948,7 @@ snapshots:
       '@parcel/transformer-js': 2.8.3(@parcel/core@2.8.3)
       '@parcel/transformer-json': 2.8.3(@parcel/core@2.8.3)
 
-  gatsby-plugin-page-creator@5.16.1(bare-buffer@3.7.4)(gatsby@5.16.4(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.16.0)(supports-color@8.1.1):
+  gatsby-plugin-page-creator@5.16.1(bare-buffer@3.7.4)(gatsby@5.16.5(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.16.0)(supports-color@8.1.1):
     dependencies:
       '@babel/runtime': 7.29.20
       '@babel/traverse': 7.29.20(supports-color@8.1.1)
@@ -10956,10 +10956,10 @@ snapshots:
       chokidar: 3.6.0
       fs-exists-cached: 1.0.0
       fs-extra: 11.4.1
-      gatsby: 5.16.4(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2)
+      gatsby: 5.16.5(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2)
       gatsby-core-utils: 4.16.1
       gatsby-page-utils: 3.16.1
-      gatsby-plugin-utils: 4.16.1(bare-buffer@3.7.4)(gatsby@5.16.4(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.16.0)
+      gatsby-plugin-utils: 4.16.1(bare-buffer@3.7.4)(gatsby@5.16.5(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.16.0)
       globby: 11.1.0
       lodash: 4.18.1
     transitivePeerDependencies:
@@ -10969,17 +10969,17 @@ snapshots:
       - react-native-b4a
       - supports-color
 
-  gatsby-plugin-postcss@6.16.1(gatsby@5.16.4(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2))(postcss@8.5.35)(typescript@7.1.2)(webpack@5.98.0(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(postcss@8.5.35)):
+  gatsby-plugin-postcss@6.16.1(gatsby@5.16.5(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2))(postcss@8.5.35)(typescript@7.1.2)(webpack@5.98.0(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(postcss@8.5.35)):
     dependencies:
       '@babel/runtime': 7.29.20
-      gatsby: 5.16.4(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2)
+      gatsby: 5.16.5(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2)
       postcss: 8.5.35
       postcss-loader: 7.3.4(postcss@8.5.35)(typescript@7.1.2)(webpack@5.98.0(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(postcss@8.5.35))
     transitivePeerDependencies:
       - typescript
       - webpack
 
-  gatsby-plugin-typescript@5.16.1(gatsby@5.16.4(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2))(supports-color@8.1.1):
+  gatsby-plugin-typescript@5.16.1(gatsby@5.16.5(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2))(supports-color@8.1.1):
     dependencies:
       '@babel/core': 7.29.21(supports-color@8.1.1)
       '@babel/plugin-proposal-nullish-coalescing-operator': 7.18.6(@babel/core@7.29.21(supports-color@8.1.1))
@@ -10987,17 +10987,17 @@ snapshots:
       '@babel/plugin-proposal-optional-chaining': 7.21.0(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/preset-typescript': 7.29.17(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/runtime': 7.29.20
-      babel-plugin-remove-graphql-queries: 5.16.1(@babel/core@7.29.21(supports-color@8.1.1))(gatsby@5.16.4(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2))
-      gatsby: 5.16.4(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2)
+      babel-plugin-remove-graphql-queries: 5.16.1(@babel/core@7.29.21(supports-color@8.1.1))(gatsby@5.16.5(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2))
+      gatsby: 5.16.5(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2)
     transitivePeerDependencies:
       - supports-color
 
-  gatsby-plugin-utils@4.16.1(bare-buffer@3.7.4)(gatsby@5.16.4(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.16.0):
+  gatsby-plugin-utils@4.16.1(bare-buffer@3.7.4)(gatsby@5.16.5(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.16.0):
     dependencies:
       '@babel/runtime': 7.29.20
       fastq: 1.20.5
       fs-extra: 11.4.1
-      gatsby: 5.16.4(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2)
+      gatsby: 5.16.5(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2)
       gatsby-core-utils: 4.16.1
       gatsby-sharp: 1.16.1(bare-buffer@3.7.4)
       graphql: 16.16.0
@@ -11032,7 +11032,7 @@ snapshots:
       - bare-buffer
       - react-native-b4a
 
-  gatsby-source-graphql@5.16.1(@types/react@19.3.4)(gatsby@5.16.4(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.16.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  gatsby-source-graphql@5.16.1(@types/react@19.3.4)(gatsby@5.16.5(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.16.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       '@apollo/client': 3.14.1(@types/react@19.3.4)(graphql@16.16.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@babel/runtime': 7.29.20
@@ -11040,7 +11040,7 @@ snapshots:
       '@graphql-tools/utils': 8.13.1(graphql@16.16.0)
       '@graphql-tools/wrap': 8.5.1(graphql@16.16.0)
       dataloader: 2.2.3
-      gatsby: 5.16.4(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2)
+      gatsby: 5.16.5(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2)
       gatsby-core-utils: 4.16.1
       invariant: 2.2.4
       node-fetch: 2.7.0
@@ -11062,7 +11062,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  gatsby@5.16.4(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2):
+  gatsby@5.16.5(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2):
     dependencies:
       '@babel/code-frame': 7.29.20
       '@babel/core': 7.29.21(supports-color@8.1.1)
@@ -11103,7 +11103,7 @@ snapshots:
       babel-loader: 8.4.1(@babel/core@7.29.21(supports-color@8.1.1))(webpack@5.98.0(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(postcss@8.5.35))
       babel-plugin-add-module-exports: 1.0.4
       babel-plugin-dynamic-import-node: 2.3.3
-      babel-plugin-remove-graphql-queries: 5.16.1(@babel/core@7.29.21(supports-color@8.1.1))(gatsby@5.16.4(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2))
+      babel-plugin-remove-graphql-queries: 5.16.1(@babel/core@7.29.21(supports-color@8.1.1))(gatsby@5.16.5(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2))
       babel-preset-gatsby: 3.16.1(@babel/core@7.29.21(supports-color@8.1.1))(core-js@3.52.0)(supports-color@8.1.1)
       better-opn: 2.1.1
       bluebird: 3.7.2
@@ -11152,9 +11152,9 @@ snapshots:
       gatsby-link: 5.16.1(@gatsbyjs/reach-router@2.0.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       gatsby-page-utils: 3.16.1
       gatsby-parcel-config: 1.16.1(@parcel/core@2.8.3)
-      gatsby-plugin-page-creator: 5.16.1(bare-buffer@3.7.4)(gatsby@5.16.4(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.16.0)(supports-color@8.1.1)
-      gatsby-plugin-typescript: 5.16.1(gatsby@5.16.4(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2))(supports-color@8.1.1)
-      gatsby-plugin-utils: 4.16.1(bare-buffer@3.7.4)(gatsby@5.16.4(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.16.0)
+      gatsby-plugin-page-creator: 5.16.1(bare-buffer@3.7.4)(gatsby@5.16.5(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.16.0)(supports-color@8.1.1)
+      gatsby-plugin-typescript: 5.16.1(gatsby@5.16.5(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2))(supports-color@8.1.1)
+      gatsby-plugin-utils: 4.16.1(bare-buffer@3.7.4)(gatsby@5.16.5(babel-eslint@10.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1))(bare-buffer@3.7.4)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.16.0)
       gatsby-react-router-scroll: 6.16.1(@gatsbyjs/reach-router@2.0.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       gatsby-script: 2.16.1(@gatsbyjs/reach-router@2.0.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       gatsby-worker: 2.16.2(supports-color@8.1.1)
